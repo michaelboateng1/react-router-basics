@@ -1,0 +1,35 @@
+.container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 2em;
+  flex: 1;
+  margin-top: 40px;
+}
+
+.container ul li {
+  list-style: none;
+  background-color: hsl(240, 86%, 92%);
+  margin: 1.5em 0;
+  padding: 0.8em 1.5em;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.btn {
+  padding: 10px;
+  background-color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+@media (min-width: 768px) {
+  .container {
+    width: 800px;
+  }
+}

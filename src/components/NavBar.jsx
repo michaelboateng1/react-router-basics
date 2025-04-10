@@ -13,6 +13,9 @@ const NavBar = () => {
         <li>
           <Link to="/contact">Contact</Link>
         </li>
+        <li>
+          <Link to="/people">People</Link>
+        </li>
       </ul>
     </nav>
   );
