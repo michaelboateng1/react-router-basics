@@ -1,14 +1,24 @@
-import { data } from "../db/db";
-import { useState, useEffect } from "react";
-
 import SinglePerson from "../components/SinglePerson";
+import { useFetchData } from "../Hooks/useFetchData";
 
 const PeopleList = () => {
-  const [people, setPeople] = useState([]);
+  const { people, isLoading, isError, errorMsg } = useFetchData();
 
-  useEffect(() => {
-    setPeople(data);
-  }, []);
+  if (isLoading) {
+    return (
+      <main className="container">
+        <h2>Loading...</h2>
+      </main>
+    );
+  }
+
+  if (isError) {
+    return (
+      <main className="container">
+        <h2>{errorMsg}</h2>
+      </main>
+    );
+  }
 
   return (
     <main className="container">
