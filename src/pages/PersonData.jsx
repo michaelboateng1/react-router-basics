@@ -5,11 +5,10 @@ import { useEffect, useState } from "react";
 
 const PersonData = () => {
   const { id } = useParams();
+  const { people, isLoading } = useFetchData();
 
   const [person, setPerson] = useState({});
   const [isEmpty, setIsEmpty] = useState(false);
-
-  const { people, isLoading } = useFetchData();
 
   useEffect(() => {
     if (people.length) {
